@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery - Animated Showcase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-logo">PhotoGallery</div>
+        <div class="nav-links">
+            <button class="nav-btn active" data-page="0">Gallery 1</button>
+            <button class="nav-btn" data-page="1">Gallery 2</button>
+            <button class="nav-btn" data-page="2">Gallery 3</button>
+            <button class="nav-btn" data-page="3">Gallery 4</button>
+        </div>
+    </nav>
+
+    <!-- Pages Container -->
+    <div class="pages-container">
+        <!-- Page 1 -->
+        <div class="page page-active" data-index="0">
+            <div class="parallax-bg layer-1"></div>
+            <div class="parallax-bg layer-2"></div>
+            <div class="parallax-bg layer-3"></div>
+            <div class="content">
+                <h1>Gallery 1</h1>
+                <div class="gallery-grid">
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" alt="Mountain">
+                        <div class="photo-overlay">Mountain View</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1479749971702-a4dcd3626088?w=400&h=400&fit=crop" alt="Ocean">
+                        <div class="photo-overlay">Ocean Waves</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" alt="Forest">
+                        <div class="photo-overlay">Forest Path</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" alt="Sunset">
+                        <div class="photo-overlay">Golden Sunset</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 2 -->
+        <div class="page" data-index="1">
+            <div class="parallax-bg layer-1" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+            <div class="parallax-bg layer-2" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+            <div class="parallax-bg layer-3" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+            <div class="content">
+                <h1>Gallery 2</h1>
+                <div class="gallery-grid">
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" alt="Aurora">
+                        <div class="photo-overlay">Aurora Borealis</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1479749971702-a4dcd3626088?w=400&h=400&fit=crop" alt="Desert">
+                        <div class="photo-overlay">Desert Dunes</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" alt="Canyon">
+                        <div class="photo-overlay">Grand Canyon</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" alt="Lake">
+                        <div class="photo-overlay">Crystal Lake</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 3 -->
+        <div class="page" data-index="2">
+            <div class="parallax-bg layer-1" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+            <div class="parallax-bg layer-2" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);"></div>
+            <div class="parallax-bg layer-3" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+            <div class="content">
+                <h1>Gallery 3</h1>
+                <div class="gallery-grid">
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" alt="Volcano">
+                        <div class="photo-overlay">Volcanic Landscape</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1479749971702-a4dcd3626088?w=400&h=400&fit=crop" alt="Waterfall">
+                        <div class="photo-overlay">Cascading Falls</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" alt="Northern Lights">
+                        <div class="photo-overlay">Northern Lights</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" alt="Glacier">
+                        <div class="photo-overlay">Glacial Beauty</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 4 -->
+        <div class="page" data-index="3">
+            <div class="parallax-bg layer-1" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);"></div>
+            <div class="parallax-bg layer-2" style="background: linear-gradient(135deg, #2e2e78 0%, #662d8c 100%);"></div>
+            <div class="parallax-bg layer-3" style="background: linear-gradient(135deg, #34e89e 0%, #0a3d62 100%);"></div>
+            <div class="content">
+                <h1>Gallery 4</h1>
+                <div class="gallery-grid">
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" aurora-borealis">
+                        <div class="photo-overlay">Aurora Borealis</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1479749971702-a4dcd3626088?w=400&h=400&fit=crop" alt="Milky Way">
+                        <div class="photo-overlay">Milky Way</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" alt="Starfield">
+                        <div class="photo-overlay">Starfield</div>
+                    </div>
+                    <div class="photo-item">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=400&fit=crop" alt="Space">
+                        <div class="photo-overlay">Cosmic View</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating particles for animation -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
